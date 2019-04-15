@@ -17,6 +17,6 @@ Welcome to the Jae-in-Lee wiki!
 # 문서 링크
 [Test] (https://github.com/lji5455/Jae-in-Lee)
 
-[미생성 문서1] (https://github.com/lji5455/Jae-in-Lee/wiki/미생성)
+[미생성 문서1] (https://github.com/lji5455/Jae-in-Lee/wiki/미생성 문서1)
 
 [[미생성 문서2]]
